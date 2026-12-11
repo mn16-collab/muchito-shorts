@@ -6,6 +6,20 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SKILL="$ROOT/skill"
 export FACELESS_HOME="${FACELESS_HOME:-$HOME/.faceless-shorts}"
+
+# On cloud runners Chrome's sandbox is blocked. Wrap the real binary so the
+# capture engine always launches it with the flags headless CI needs.
+REAL_CHROME="${CHROME:-}"
+if [ -n "$REAL_CHROME" ] && [ -x "$REAL_CHROME" ]; then
+  WRAP="$ROOT/outputs/.chrome-wrapper"
+  cat > "$WRAP" <<EOF
+#!/usr/bin/env bash
+exec "$REAL_CHROME" --no-sandbox --disable-dev-shm-usage --disable-gpu "\$@"
+EOF
+  chmod +x "$WRAP"
+  export CHROME="$WRAP"
+fi
+
 DATE="$(date -u +%F)"
 DAY="$(date -u +%j)"
 

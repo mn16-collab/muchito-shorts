@@ -1,3 +1,4 @@
 outputs/_work/
+outputs/.chrome-wrapper
 *.pyc
 __pycache__/

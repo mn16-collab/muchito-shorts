@@ -58,6 +58,8 @@ jobs:
         run: bash scripts/render.sh
         env:
           CHROME: ${{ steps.setup-chrome.outputs.chrome-path }}
+          SOFTWARE_GL: '1'
+          FPS: '24'
 
       - name: Commit the finished video and posting copy
         run: |
