@@ -1,13 +1,12 @@
 {
   "date": "2026-12-11",
-  "name": "muchito-2026-12-11-house-fire",
-  "template": "house-fire",
-  "title": "What Would You Do If Your House Caught Fire?",
-  "hook": "What would you do if you woke up and your house was on fire?",
-  "video": "outputs/2026-12-11/muchito-2026-12-11-house-fire.mp4",
+  "name": "muchito-2026-12-11-quiet-good-news",
+  "template": "quiet-good-news",
+  "title": "When Someone Goes Quiet After Your Good News",
+  "hook": "If someone goes quiet right after you share good news, pay attention.",
+  "video": "outputs/2026-12-11/muchito-2026-12-11-quiet-good-news.mp4",
   "cover": "outputs/2026-12-11/cover.jpg",
   "posting_copy": "outputs/2026-12-11/POSTING-COPY.txt",
-  "generated_at": "2026-12-11T13:48:45.357693+01:00",
-  "posted": true,
-  "note": "Test render on 2026-12-11; already posted to TikTok. Do not repost."
+  "generated_at": "2026-12-11T13:15:03.251096+00:00",
+  "posted": false
 }
