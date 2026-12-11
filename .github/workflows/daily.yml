@@ -1,0 +1,75 @@
+name: Muchito daily short (free, code-only)
+
+on:
+  schedule:
+    # GitHub cron is UTC. 07:00 UTC = 08:00 Berlin in winter.
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: muchito-daily-short
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: System tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg chromium
+          python -m pip install -q uv
+
+      - name: Cache voice and whisper models
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.faceless-shorts/venv
+            ~/.faceless-shorts/kokoro
+            ~/.cache/huggingface
+          key: ${{ runner.os }}-faceless-models-v1
+
+      - name: Set up the free skill
+        run: bash skill/scripts/setup.sh
+        env:
+          CHROME: /usr/bin/chromium
+
+      - name: Render today's short
+        run: bash scripts/render.sh
+        env:
+          CHROME: /usr/bin/chromium
+
+      - name: Commit the finished video and posting copy
+        run: |
+          git config user.name "muchito-bot"
+          git config user.email "muchito-bot@users.noreply.github.com"
+          git add -A outputs
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+          else
+            git commit -m "Daily short $(date -u +%F)"
+          fi
+          git push
+
+      - name: Keep a 30-day copy
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_id }}
+          path: |
+            outputs/*/*.mp4
+            outputs/*/cover.jpg
+          retention-days: 30

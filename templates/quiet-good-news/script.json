@@ -1,0 +1,28 @@
+{
+  "title": "When Someone Goes Quiet After Your Good News",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Original psychology-based narration; no external factual claims. Visual style follows the Stick Story kit with the shared realism pass."
+  ],
+  "lines": [
+    { "text": "If someone goes quiet right after you share good news, pay attention.", "caps": "They go *quiet. | Pay *attention." },
+    { "text": "Most people assume the worst. They think, well, they're just jealous.", "caps": "Assume *jealous." },
+    { "text": "And sometimes, that's exactly what it is.", "caps": "Sometimes it *is." },
+    { "text": "But here's the part nobody talks about.", "caps": "The part nobody *says." },
+    { "text": "Some people go quiet because your news reminds them of what they're still waiting for.", "caps": "Their own *waiting." },
+    { "text": "They're not happy you're hurting. They're just reminded that they're hurting.", "caps": "Not your *pain. | Their *own." },
+    { "text": "So how do you tell the difference?", "caps": "Tell the *difference." },
+    { "text": "Watch what they do next, not what they say.", "caps": "Watch what they *do. | Not what they *say." },
+    { "text": "If they ask you more questions, lean in, and stay curious, they're with you.", "caps": "More *questions. | They're with *you." },
+    { "text": "They're just processing their own stuff.", "caps": "Just *processing." },
+    { "text": "If they change the subject, give a short answer, or make a joke out of it, that's the quiet you feel.", "caps": "Change the *subject. | That's the *quiet." },
+    { "text": "You don't need to call it out. Just notice it.", "caps": "Don't call it *out. | Just *notice." },
+    { "text": "Because the people who clap the loudest aren't always the ones rooting for you.", "caps": "Loudest isn't *rooting." },
+    { "text": "And the ones who go quiet aren't always against you. Notice the difference. Follow for more quiet signals.", "caps": "Quiet isn't *against. | Follow for *more." }
+  ]
+}

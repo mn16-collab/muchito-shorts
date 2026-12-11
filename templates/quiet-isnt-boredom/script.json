@@ -1,0 +1,28 @@
+{
+  "title": "When Someone Goes Quiet Around You",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Original psychology-based narration; no external factual claims. Visual style follows the Stick Story kit with the shared realism pass."
+  ],
+  "lines": [
+    { "text": "If someone goes quiet around you, don't assume they're bored.", "caps": "Quiet isn't *boredom." },
+    { "text": "Most people think silence means disinterest, awkwardness, or that they said something wrong.", "caps": "Not *disinterest. | Not *awkward." },
+    { "text": "But watch what happens when someone doesn't feel safe.", "caps": "When they're *unsafe." },
+    { "text": "They laugh a little too loud. They fill every pause. They keep checking your face for a reaction.", "caps": "Laugh too *loud. | Fill every *pause." },
+    { "text": "It's not confidence. It's performance.", "caps": "Performance, not *confidence." },
+    { "text": "Now watch someone who feels safe with you.", "caps": "Now watch *safety." },
+    { "text": "Their shoulders drop. They look away. They stop editing every word before they say it.", "caps": "Shoulders *drop. | Words *slow." },
+    { "text": "And the room gets quiet. Not empty. Just easy.", "caps": "The room gets *quiet. | Not *empty." },
+    { "text": "Here's the part most people miss. That quiet isn't distance.", "caps": "Not *distance." },
+    { "text": "It's trust. It's the moment somebody finally stops trying to impress you.", "caps": "It's *trust. | No more *performing." },
+    { "text": "So if someone goes silent around you, don't fill the space.", "caps": "Don't fill the *space." },
+    { "text": "Don't take it personally. Just let it be.", "caps": "Not *personal." },
+    { "text": "Because the people who feel safest with you are often the ones who say the least.", "caps": "Safest people say *least." },
+    { "text": "Notice who gets quiet around you. That's your real circle. Follow for more quiet signals.", "caps": "Notice who gets *quiet. | Follow for *more." }
+  ]
+}

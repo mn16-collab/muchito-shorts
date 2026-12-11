@@ -1,0 +1,22 @@
+{
+  "title": "What Would You Do If You Woke Up In A Room With Two Doors?",
+  "voice": "am_fenrir",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.7,
+  "gap": 0.3,
+  "music": "none",
+  "sources": [],
+  "lines": [
+    { "text": "You wake up in a locked room. Two doors. One is marked freedom. One is marked trap." },
+    { "text": "A note on the floor says, one of these signs is telling the truth." },
+    { "text": "Step one. Don't run at the first door. Panic is exactly what this room is designed to create." },
+    { "text": "Step two. Look at the handles. One of them is warm. Someone used it moments ago." },
+    { "text": "Step three. Look at the floor. Fresh footprints lead to that same door." },
+    { "text": "The warm handle and the footprints agree. So that is the real way out, or so it seems." },
+    { "text": "But here is the twist. Both signs are lies. The door marked trap is the one people actually escape through." },
+    { "text": "Because nobody checks the door they are afraid of. Fear makes you follow the label instead of the evidence." },
+    { "text": "The lesson. In a crisis, the obvious answer is the trap. The one you ignore is usually the way out." },
+    { "text": "Would you have checked both doors, or would you have trusted the sign? Tell me in the comments. Follow for more stories like this. Sometimes the way out is the door you walk past." }
+  ]
+}

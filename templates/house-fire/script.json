@@ -1,0 +1,25 @@
+{
+  "title": "What Would You Do If Your House Caught Fire?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "American Red Cross, Home Fire Safety: smoke alarms, get out and stay out, crawl low under smoke, close doors behind you, stop drop and roll, call 911 from outside",
+    "NFPA, Fire Deaths and Smoke: smoke inhalation is the leading cause of fire deaths; test smoke alarms every month; close doors to slow fire spread"
+  ],
+  "lines": [
+    { "text": "What would you do if you woke up and your house was on fire?", "caps": "What would *you | do if your *house | was on *fire?" },
+    { "text": "It's two in the morning, and the smoke alarm starts screaming.", "caps": "Two in the *morning | alarm starts *screaming." },
+    { "text": "Step one: get out, don't hide.", "caps": "Step *one: | get *out, | don't *hide." },
+    { "text": "Smoke kills more than flames, so never hide under a bed.", "caps": "Smoke *kills | more than *flames | under a *bed." },
+    { "text": "Step two: stay low and crawl, where the air is cleanest.", "caps": "Step *two: | stay *low | and *crawl." },
+    { "text": "Step three: close the doors behind you.", "caps": "Step *three: | close the *doors | behind *you." },
+    { "text": "Step four: if your clothes catch fire, stop, drop, and roll.", "caps": "Step *four: | stop, *drop, | and *roll." },
+    { "text": "Step five: get outside, call for help, and never go back in.", "caps": "Step *five: | get *outside | call for *help | never go *back." },
+    { "text": "But the real trick? Test your smoke alarm once a month.", "caps": "The real *trick? | test your *alarm | once a *month." },
+    { "text": "Do that, and you'll already know exactly what to do.", "caps": "Do *that, | and you'll already *know | exactly what to *do." }
+  ]
+}

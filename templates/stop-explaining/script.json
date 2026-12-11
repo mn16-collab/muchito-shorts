@@ -1,0 +1,26 @@
+{
+  "title": "What Happens When You Stop Over-Explaining Yourself?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.45,
+  "outro": 0.9,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Forbes (2026), summary of a 2025 study on social evaluation of written communication - hedging language lowers perceived knowledgeableness and professionalism; direct statements are judged more competent",
+    "Kirkland et al., Interspeech 2023 - disfluencies (repetitions and filled pauses) negatively affect ratings of speaker competence and confidence",
+    "Economic Times (2026), review of clinical psychology research - over-explaining is often driven by perceived threat and impression management rather than a need for clarity"
+  ],
+  "lines": [
+    { "text": "Ever notice how the quietest person in the room often gets the most respect?", "caps": "EVER NOTICE | THE *QUIETEST | PERSON GETS | THE *RESPECT" },
+    { "text": "It isn't magic. It's what happens when you stop over-explaining.", "caps": "IT ISN'T | *MAGIC | WHAT HAPPENS | STOP *OVER-EXPLAINING" },
+    { "text": "Every time you justify a small choice, you're really saying, please don't judge me.", "caps": "EVERY TIME | YOU *JUSTIFY | A SMALL CHOICE | PLEASE DON'T | *JUDGE ME" },
+    { "text": "And people hear it. Every extra why makes you sound less sure.", "caps": "PEOPLE *HEAR IT | EVERY EXTRA | *WHY | SOUND LESS *SURE" },
+    { "text": "Psychologists found that hedges and fillers lower how competent you seem.", "caps": "PSYCHOLOGISTS | HEDGES AND | *FILLERS | LOWER HOW | *COMPETENT" },
+    { "text": "The fewer words you use, the more weight each one carries.", "caps": "FEWER *WORDS | MORE *WEIGHT | EACH ONE | *CARRIES" },
+    { "text": "So you say it once, let it sit, and let them come to you.", "caps": "SAY IT | *ONCE | LET IT *SIT | COME TO *YOU" },
+    { "text": "But here's the twist: cut too much and you don't seem confident. You seem cold.", "caps": "BUT HERE'S | THE *TWIST | CUT TOO MUCH | NOT *CONFIDENT | YOU SEEM *COLD" },
+    { "text": "The trick isn't fewer words. It's fewer apologies.", "caps": "NOT FEWER | *WORDS | FEWER *APOLOGIES" },
+    { "text": "Say it once. Say it calm. Then stop talking.", "caps": "SAY IT *ONCE | SAY IT *CALM | THEN *STOP" }
+  ]
+}
