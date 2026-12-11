@@ -12,7 +12,7 @@ DAY="$(date -u +%j)"
 mapfile -t TPLS < <(find "$ROOT/templates" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' | sort)
 N=${#TPLS[@]}
 [ "$N" -gt 0 ] || { echo "No templates in $ROOT/templates" >&2; exit 1; }
-TPL="${TPLS[$((10#$DAY % N))]}"
+TPL="${TPLS[$(((10#$DAY + 1) % N))]}"
 NAME="muchito-$DATE-$TPL"
 WORK="$ROOT/outputs/_work"
 PROJ="$WORK/$NAME"

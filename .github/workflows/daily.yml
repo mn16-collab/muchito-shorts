@@ -31,8 +31,14 @@ jobs:
       - name: System tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg chromium
+          sudo apt-get install -y -qq ffmpeg
           python -m pip install -q uv
+
+      - name: Install real Google Chrome
+        id: setup-chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
 
       - name: Cache voice and whisper models
         uses: actions/cache@v4
@@ -46,12 +52,12 @@ jobs:
       - name: Set up the free skill
         run: bash skill/scripts/setup.sh
         env:
-          CHROME: /usr/bin/chromium
+          CHROME: ${{ steps.setup-chrome.outputs.chrome-path }}
 
       - name: Render today's short
         run: bash scripts/render.sh
         env:
-          CHROME: /usr/bin/chromium
+          CHROME: ${{ steps.setup-chrome.outputs.chrome-path }}
 
       - name: Commit the finished video and posting copy
         run: |
