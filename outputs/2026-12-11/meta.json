@@ -7,6 +7,11 @@
   "video": "outputs/2026-12-11/muchito-2026-12-11-quiet-good-news.mp4",
   "cover": "outputs/2026-12-11/cover.jpg",
   "posting_copy": "outputs/2026-12-11/POSTING-COPY.txt",
-  "generated_at": "2026-12-11T13:15:03.251096+00:00",
-  "posted": false
+  "generated_at": "2026-12-11T14:15:03.251096+01:00",
+  "posted": true,
+  "postedTo": [
+    "tiktok",
+    "youtube"
+  ],
+  "scheduledFor": "2026-12-12T18:00:00+01:00"
 }
